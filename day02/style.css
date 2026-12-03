@@ -1,0 +1,20 @@
+body {
+    front-family: sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+h1 {
+    color:lightsalmon
+}
+
+
+h2 {
+    color: #2563eb;
+    border-bottom : 2px solid #2563eb;
+}
+
+a {
+    color: #2563eb;
+    text-decoration: none
+}
